@@ -1,0 +1,18 @@
+server:
+  host: 127.0.0.1
+  port: 8808
+models:
+  default: voxcpm2
+  cache_size: 1
+  vram_buffer_gb: 1.0
+  models_dir: ./models
+  active_model: VoxCPM2
+paths:
+  data_dir: data
+  audio_dir: data/audio
+  workspaces_dir: data/workspaces
+llm:
+  enabled: false
+  provider: ollama
+  base_url: http://localhost:11434
+  model: qwen2.5:7b

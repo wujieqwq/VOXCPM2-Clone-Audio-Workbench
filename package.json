@@ -1,0 +1,69 @@
+{
+  "name": "voice-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "CastLight Studio",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "concurrently -k -n backend,client -c cyan,magenta \"npm:dev:backend\" \"npm:dev:client\"",
+    "dev:client": "vite --host 0.0.0.0",
+    "dev:backend": ".venv\\Scripts\\python.exe run.py --dev",
+    "build": "tsc -b && vite build",
+    "build:backend": ".venv/Scripts/pyinstaller.exe backend/build_backend.spec --noconfirm --distpath build --workpath build/.pyiwork",
+    "pack": "npm run build && npm run build:backend && electron-builder --dir",
+    "dist:win": "npm run build && npm run build:backend && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.10.2",
+    "concurrently": "^9.2.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-h5-audio-player": "^3.10.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.10",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.castlight.voicestudio",
+    "productName": "铸光音频工作站",
+    "copyright": "Copyright © 2026 CastLight Studio",
+    "directories": {
+      "output": "release",
+      "buildResources": "electron"
+    },
+    "electronDownload": {
+      "mirror": "https://registry.npmmirror.com/-/binary/electron/"
+    },
+    "files": [
+      "electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      { "from": "dist", "to": "dist" },
+      { "from": "build/backend-dist", "to": "backend" }
+    ],
+    "extraFiles": [
+      "config.yaml",
+      { "from": "models", "to": "models" }
+    ],
+    "win": {
+      "target": [
+        { "target": "nsis", "arch": "x64" }
+      ],
+      "icon": "electron/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "${productName}-${version}-setup.${ext}"
+    }
+  }
+}

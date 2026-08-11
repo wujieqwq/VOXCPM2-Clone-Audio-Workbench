@@ -1,0 +1,80 @@
+[
+  {
+    "id": "gentle",
+    "name": "温柔",
+    "description": "温柔甜美，语速适中",
+    "category": "emotion"
+  },
+  {
+    "id": "cheerful",
+    "name": "欢快",
+    "description": "活泼开朗，语速稍快，带着笑意",
+    "category": "emotion"
+  },
+  {
+    "id": "sad",
+    "name": "悲伤",
+    "description": "低沉缓慢，带着忧伤",
+    "category": "emotion"
+  },
+  {
+    "id": "serious",
+    "name": "严肃",
+    "description": "沉稳有力，语速较慢，语气坚定",
+    "category": "emotion"
+  },
+  {
+    "id": "excited",
+    "name": "激昂",
+    "description": "高亢有力，语速较快，充满激情",
+    "category": "emotion"
+  },
+  {
+    "id": "calm",
+    "name": "平静",
+    "description": "平和自然，语速适中，不带情感波动",
+    "category": "emotion"
+  },
+  {
+    "id": "whisper",
+    "name": "耳语",
+    "description": "轻声细语，像在耳边低语",
+    "category": "style"
+  },
+  {
+    "id": "narration",
+    "name": "旁白",
+    "description": "播音腔，字正腔圆，适合有声读物",
+    "category": "style"
+  },
+  {
+    "id": "storytelling",
+    "name": "讲故事",
+    "description": "绘声绘色，抑扬顿挫，像在给孩子讲故事",
+    "category": "style"
+  },
+  {
+    "id": "young_female",
+    "name": "年轻女性",
+    "description": "年轻女性，声音清脆悦耳",
+    "category": "voice"
+  },
+  {
+    "id": "middle_male",
+    "name": "中年男性",
+    "description": "中年男性，声音浑厚沉稳",
+    "category": "voice"
+  },
+  {
+    "id": "elderly",
+    "name": "老年",
+    "description": "老年人，语速较慢，声音沧桑",
+    "category": "voice"
+  },
+  {
+    "id": "child",
+    "name": "儿童",
+    "description": "儿童，声音稚嫩活泼",
+    "category": "voice"
+  }
+]

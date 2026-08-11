@@ -1,0 +1,3 @@
+# 仅用于打包后端的构建期依赖。运行时依赖(torch/voxcpm 等)已在 .venv 中，
+# 由 PyInstaller 一并收集进 exe，无需在此列出。
+pyinstaller>=6.0

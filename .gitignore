@@ -1,0 +1,40 @@
+node_modules/
+dist/
+build/
+release/
+.env
+data/
+*.pyc
+__pycache__/
+*.egg-info/
+.venv/
+models/
+pretrained_models/
+.DS_Store
+npm-debug.log*
+*.local
+*.tsbuildinfo
+.claude/
+temp/
+
+# 误创建 / 临时测试
+nul
+test_audio_tmp/
+test_audio_tmp2/
+*.tmp
+
+# 缓存
+.electron-cache/
+.pytest_cache/
+.mypy_cache/
+*.pyo
+
+# 日志
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# 项目工作区记忆（本地私有，不上传）
+.workbuddy/
